@@ -3,6 +3,10 @@
   Hi, I'm Zen Allaham 👋
 </h1>
 
+<p align="center">
+  <img src="https://res.cloudinary.com/dgagbheuj/image/upload/v1796160419/a7cfovlptmcco7zqafkg.png"/>
+</p>
+
 I'm a Software Engineer passionate about building reliable, scalable, and well-structured software systems.
 
 I enjoy exploring how things work under the hood, designing backend architectures, and turning ideas into practical solutions.
